@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auto Login</title>
+</head>
+<body>
+
+<h2>Auto Login Page</h2>
+
+<form id="loginForm" method="POST" action="/login">
+    <input type="text" name="username" id="username" value="{{ username }}">
+    <br><br>
+    <input type="password" name="password" id="password" value="{{ password }}">
+    <br><br>
+    <button type="submit">Login</button>
+</form>
+
+<script>
+    window.onload = function () {
+        document.getElementById("loginForm").submit();
+    };
+</script>
+
+</body>
+</html>

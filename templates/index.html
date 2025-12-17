@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auto Login Loop</title>
+</head>
+<body>
+
+<h3>Auto Login Running...</h3>
+
+<form id="loginForm" method="POST" action="/login">
+    <input type="text" name="username" value="{{ username }}">
+    <input type="password" name="password" value="{{ password }}">
+</form>
+
+<script>
+    setTimeout(() => {
+        document.getElementById("loginForm").submit();
+    }, 500);
+</script>
+
+</body>
+</html>
